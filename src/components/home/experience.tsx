@@ -24,6 +24,42 @@ export default function Experience() {
           <h3 className="text-lg md:text-xl font-medium color-secondary">
             Senior Software Engineer
           </h3>
+
+          <p className="text-md md:text-lg font-light color-primary leading-8">
+            {'\u2022'} Shipped 10 features in 5 months for FeedVibe, a food
+            discovery app with 35,000+ monthly users on iOS and Android, using
+            Flutter, Hono, and Cloudflare Workers.
+          </p>
+
+          <div className="flex items-center gap-x-6 gap-y-3 flex-wrap">
+            <a className="w-fit flex items-center color-secondary gap-2 hover:cursor-pointer" href="https://apps.apple.com/my/app/feedvibe/id6670739529" target="_blank" rel="noreferrer noopener" aria-label="FeedVibe iOS App (opens in a new tab)" title="FeedVibe iOS App">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" className="h-4 w-4" aria-hidden="true">
+                <path stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" d="M15.197 3.35462C16.8703 1.67483 19.4476 1.53865 20.9536 3.05046C22.4596 4.56228 22.3239 7.14956 20.6506 8.82935L18.2268 11.2626M10.0464 14C8.54044 12.4882 8.67609 9.90087 10.3494 8.22108L12.5 6.06212"/>
+                <path stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" d="M13.9536 10C15.4596 11.5118 15.3239 14.0991 13.6506 15.7789L11.2268 18.2121L8.80299 20.6454C7.12969 22.3252 4.55237 22.4613 3.0464 20.9495C1.54043 19.4377 1.67609 16.8504 3.34939 15.1706L5.77323 12.7373"/>
+              </svg>
+
+              <p className="font-medium">iOS</p>
+            </a>
+
+            <a className="w-fit flex items-center color-secondary gap-2 hover:cursor-pointer" href="https://play.google.com/store/apps/details?id=app.feedvibe" target="_blank" rel="noreferrer noopener" aria-label="FeedVibe Android App (opens in a new tab)" title="FeedVibe Android App">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" className="h-4 w-4" aria-hidden="true">
+                <path stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" d="M15.197 3.35462C16.8703 1.67483 19.4476 1.53865 20.9536 3.05046C22.4596 4.56228 22.3239 7.14956 20.6506 8.82935L18.2268 11.2626M10.0464 14C8.54044 12.4882 8.67609 9.90087 10.3494 8.22108L12.5 6.06212"/>
+                <path stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" d="M13.9536 10C15.4596 11.5118 15.3239 14.0991 13.6506 15.7789L11.2268 18.2121L8.80299 20.6454C7.12969 22.3252 4.55237 22.4613 3.0464 20.9495C1.54043 19.4377 1.67609 16.8504 3.34939 15.1706L5.77323 12.7373"/>
+              </svg>
+
+              <p className="font-medium">Android</p>
+            </a>
+          </div>
+
+          <p className="text-md md:text-lg font-light color-primary leading-8">
+            {'\u2022'} Developed VibeCoins, a rewards system that helped grow
+            post views 120% and verified reviews 60% in 2 months.
+          </p>
+
+          <p className="text-md md:text-lg font-light color-primary leading-8">
+            {'\u2022'} Built real-time group chat for up to 200 people per room,
+            with receipt scanning and bill splitting.
+          </p>
         </div>
       </div>
 

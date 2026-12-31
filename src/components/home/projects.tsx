@@ -6,27 +6,6 @@ export default function Projects() {
       </h1>
 
       <div className="flex flex-col gap-2 md:gap-4">
-        <a className="w-fit flex items-center color-secondary gap-3 hover:cursor-pointer" href="https://techconcept.my/" target="_blank" rel="noreferrer noopener" aria-label="Tech Concept (opens in a new tab)" title="Tech Concept">
-          <h2 className="text-lg md:text-xl font-medium color-secondary">
-            Tech Concept
-          </h2>
-
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" className="h-5 w-5" aria-hidden="true">
-            <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-          </svg>
-        </a>
-
-        <p className="text-md md:text-lg font-light color-primary leading-8">
-          Spearheaded the development of Tech Concept, an e-commerce platform 
-          integrating seamlessly with CommercePay, Fiuu, and Payex for secure payments. 
-          Implemented an intuitive admin dashboard with advanced user role management, 
-          including a clock-in/out and leave system for precise employee tracking. 
-          The platform also features dynamic content management for updates and user-friendly 
-          shopping features, contributing to an enhanced overall user experience.
-        </p>
-      </div>
-
-      <div className="flex flex-col gap-2 md:gap-4">
         <a className="w-fit flex items-center color-secondary gap-3 hover:cursor-pointer" href="https://www.secondsbooth.com/" target="_blank" rel="noreferrer noopener" aria-label="Seconds Booth (opens in a new tab)" title="Seconds Booth">
           <h2 className="text-lg md:text-xl font-medium color-secondary">
             Seconds Photobooth

@@ -31,6 +31,16 @@ export default function Experience() {
             Flutter, Hono, and Cloudflare Workers.
           </p>
 
+          <p className="text-md md:text-lg font-light color-primary leading-8">
+            {'\u2022'} Developed VibeCoins, a rewards system that helped grow
+            post views 120% and verified reviews 60% in 2 months.
+          </p>
+
+          <p className="text-md md:text-lg font-light color-primary leading-8">
+            {'\u2022'} Built real-time group chat for up to 200 people per room,
+            with receipt scanning and bill splitting.
+          </p>
+
           <div className="flex items-center gap-x-6 gap-y-3 flex-wrap">
             <a className="w-fit flex items-center color-secondary gap-2 hover:cursor-pointer" href="https://apps.apple.com/my/app/feedvibe/id6670739529" target="_blank" rel="noreferrer noopener" aria-label="FeedVibe iOS App (opens in a new tab)" title="FeedVibe iOS App">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" className="h-4 w-4" aria-hidden="true">
@@ -50,16 +60,6 @@ export default function Experience() {
               <p className="font-medium">Android</p>
             </a>
           </div>
-
-          <p className="text-md md:text-lg font-light color-primary leading-8">
-            {'\u2022'} Developed VibeCoins, a rewards system that helped grow
-            post views 120% and verified reviews 60% in 2 months.
-          </p>
-
-          <p className="text-md md:text-lg font-light color-primary leading-8">
-            {'\u2022'} Built real-time group chat for up to 200 people per room,
-            with receipt scanning and bill splitting.
-          </p>
         </div>
       </div>
 
